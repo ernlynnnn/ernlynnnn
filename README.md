@@ -69,6 +69,18 @@ Computer Science student at Monash University Malaysia
     </td>
 
   </tr>
+  <tr>
+    <td width="35%">
+      <img src="https://github.com/user-attachments/assets/ebed7e48-8716-4f52-9ed0-633ab855fd1a" width="550" alt="New Spirit Pro Shop landing page" />
+    </td>
+    <td>
+      <strong>New Spirit Pro Shop</strong><br><br>
+      A landing page for a badminton shop in Subang Jaya, built with HTML, CSS and vanilla JavaScript.
+      Features an interactive string tension slider, a live open/closed status from the shop's opening hours, and WhatsApp, call and directions buttons.<br>
+      <a href="https://newspiritpro.netlify.app/">Visit live site</a>
+      <br><br>
+    </td>
+  </tr>
 </table>
 <br><br>
 <br><br>
